@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+
+# Swift Package Manager / Xcode build output
+.build/
+build/
+DerivedData/
+*.xcuserstate
+
+# Compiled mac-ping binary (rebuild with swiftc — see mac-ping/README.md)
+mac-ping/MacPing.app/Contents/MacOS/MacPing

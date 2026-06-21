@@ -1,0 +1,44 @@
+{
+  "configurations": [
+    {
+      "type": "swift",
+      "request": "launch",
+      "args": [],
+      "cwd": "${workspaceFolder:slow-quit-apps}",
+      "name": "Debug slow-quit-apps",
+      "target": "slow-quit-apps",
+      "configuration": "debug",
+      "preLaunchTask": "swift: Build Debug slow-quit-apps"
+    },
+    {
+      "type": "swift",
+      "request": "launch",
+      "args": [],
+      "cwd": "${workspaceFolder:slow-quit-apps}",
+      "name": "Release slow-quit-apps",
+      "target": "slow-quit-apps",
+      "configuration": "release",
+      "preLaunchTask": "swift: Build Release slow-quit-apps"
+    },
+    {
+      "type": "swift",
+      "request": "launch",
+      "args": [],
+      "cwd": "${workspaceFolder:slow-quit-apps}",
+      "name": "Debug SlowQuitApps",
+      "target": "SlowQuitApps",
+      "configuration": "debug",
+      "preLaunchTask": "swift: Build Debug SlowQuitApps"
+    },
+    {
+      "type": "swift",
+      "request": "launch",
+      "args": [],
+      "cwd": "${workspaceFolder:slow-quit-apps}",
+      "name": "Release SlowQuitApps",
+      "target": "SlowQuitApps",
+      "configuration": "release",
+      "preLaunchTask": "swift: Build Release SlowQuitApps"
+    }
+  ]
+}
